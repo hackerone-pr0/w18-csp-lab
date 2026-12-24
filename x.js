@@ -1,0 +1,1 @@
+console.log('W18-EXEC external origin=' + location.origin + ' cookieLen=' + document.cookie.length); window.__w18 && window.__w18.exec.push('external');
